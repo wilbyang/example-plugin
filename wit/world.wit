@@ -1,0 +1,6 @@
+package component:example-plugin;
+
+world plugin {
+    export name: func() -> string;
+    export run: func(input: string) -> string;
+}
